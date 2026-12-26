@@ -6,3 +6,7 @@ __pycache__/
 # Data shared by other groups; not included until they agree
 data/group1_runs/
 data/group2/
+
+# Local Claude Code files (per machine, never commit)
+.claude/settings.local.json
+CLAUDE.local.md
